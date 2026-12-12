@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF9D-EuclideanRamseyTwentyTwoInterval",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The specified gap at one half has value $17/3$ for period twenty-nine, and for period thirty-three the gap is at most eight throughout $[9/25,16/25]$.",
+          "title": "Exact gap bounds for the twenty-two-term proof",
+          "value": "Exact gap bounds for the twenty-two-term proof."
+        },
+        "zh": {
+          "statement": "周期为二十九时，二次项系数为二分之一的间隙是 $17/3$。周期为三十三时，区间 $[9/25,16/25]$ 内的间隙至多为八。",
+          "title": "二十二项证明中的精确间隙界",
+          "value": "二十二项证明中的精确间隙界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Section 3.2, equations 17 and 19, page 7",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
+        "sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85"
+      },
+      "state": "preparing",
+      "target_digest": "c849e60e2a59099c6523fa20159ef4592d5594a2cd42f288baedddbab64fc830"
+    }
+  }
 }
