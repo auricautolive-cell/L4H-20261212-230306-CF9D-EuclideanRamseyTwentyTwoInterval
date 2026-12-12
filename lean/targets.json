@@ -24,6 +24,30 @@
           "value": "二十二项证明中的精确间隙界。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "The specified gap at one half has value $17/3$ for period twenty-nine, and for period thirty-three the gap is at most eight throughout $[9/25,16/25]$.",
+          "correspondence": "The frozen target is the closed declaration ramseyTwentyTwoInterval.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-MqfNoDv4DIWwArehJSo1Sz71y6K1dM0c6LmxgQhkHhA",
+          "scope": "Section 3.2, equations 17 and 19, page 7",
+          "source_statement": "For the coloring $(p,s)=(29,6)$, the exact calculation gives $G_{29,22}\\left(\\frac{1}{2}\\right)=\\frac{17}{3}.$ By the Lipschitz estimate and periodicity in Lemma 2.3, every $U$ satisfying $U\\in\\left[\\frac{1}{2}-\\frac{1}{330},\\frac{1}{2}+\\frac{1}{330}\\right]\\pmod{29/2}$ satisfies $G_{29,22}(U)\\leq 6$. With $[A,B]=[6,17/2]$ in Lemma 2.6, the sufficient condition ( 14 ) becomes $\\frac{5a}{2}+\\frac{b}{165}\\geq\\frac{29}{2}.$ In particular, this applies whenever $a\\geq 6$.\nNext we use $(p,s)=(33,8)$. The exact interval verification in Section 4 establishes $G_{33,22}(U)\\leq 8\\qquad\\left(\\frac{9}{25}\\leq U\\leq\\frac{16}{25}\\right).$ Taking $[A,B]=[8,17/2]$ in ( 14 ), we obtain $\\frac{a}{2}+\\frac{7b}{25}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 25a+14b\\geq 825.$ Combining ( 18 ) and ( 20 ), we are left with $1\\leq a\\leq 5,\\qquad 25a+14b<825,\\qquad b\\geq 1,\\qquad\\gcd(a,b)=1.$ There are $187$ such pairs."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "84cb1666318a6c30031b7f812f306e78fc9594ea8d8f0847de514a9e9275d94b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "67259378ba3bb3369d3e77fdcd0546f40bb7cca70efe6c0055d78eec9cdfd80f"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
+        "reviewer": "site-review-MqfNoDv4DIWwArehJSo1Sz71y6K1dM0c6LmxgQhkHhA",
+        "source_sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85",
+        "target_digest": "c849e60e2a59099c6523fa20159ef4592d5594a2cd42f288baedddbab64fc830"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
         "sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c849e60e2a59099c6523fa20159ef4592d5594a2cd42f288baedddbab64fc830"
     }
   }

@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For the coloring $(p,s)=(29,6)$, the exact calculation gives $G_{29,22}\\left(\\frac{1}{2}\\right)=\\frac{17}{3}.$ By the Lipschitz estimate and periodicity in Lemma 2.3, every $U$ satisfying $U\\in\\left[\\frac{1}{2}-\\frac{1}{330},\\frac{1}{2}+\\frac{1}{330}\\right]\\pmod{29/2}$ satisfies $G_{29,22}(U)\\leq 6$. With $[A,B]=[6,17/2]$ in Lemma 2.6, the sufficient condition ( 14 ) becomes $\\frac{5a}{2}+\\frac{b}{165}\\geq\\frac{29}{2}.$ In particular, this applies whenever $a\\geq 6$.\nNext we use $(p,s)=(33,8)$. The exact interval verification in Section 4 establishes $G_{33,22}(U)\\leq 8\\qquad\\left(\\frac{9}{25}\\leq U\\leq\\frac{16}{25}\\right).$ Taking $[A,B]=[8,17/2]$ in ( 14 ), we obtain $\\frac{a}{2}+\\frac{7b}{25}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 25a+14b\\geq 825.$ Combining ( 18 ) and ( 20 ), we are left with $1\\leq a\\leq 5,\\qquad 25a+14b<825,\\qquad b\\geq 1,\\qquad\\gcd(a,b)=1.$ There are $187$ such pairs.",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyTwentyTwoInterval : Prop :=\n  ramseyMaxGap 29 22 (1/2) = 17/3 ∧\n  (∀ u ∈ Set.Icc ((9 : ℝ)/25) (16/25), ramseyMaxGap 33 22 u ≤ 8)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "Exact gap bounds for the twenty-two-term proof.",
+      "statement": "The specified gap at one half has value $17/3$ for period twenty-nine, and for period thirty-three the gap is at most eight throughout $[9/25,16/25]$.",
+      "title": "Exact gap bounds for the twenty-two-term proof"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "二十二项证明中的精确间隙界。",
+      "statement": "周期为二十九时，二次项系数为二分之一的间隙是 $17/3$。周期为三十三时，区间 $[9/25,16/25]$ 内的间隙至多为八。",
+      "title": "二十二项证明中的精确间隙界"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF9D-EuclideanRamseyTwentyTwoInterval",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "The specified gap at one half has value $17/3$ for period twenty-nine, and for period thirty-three the gap is at most eight throughout $[9/25,16/25]$.",
+      "correspondence": "The frozen target is the closed declaration ramseyTwentyTwoInterval.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-MqfNoDv4DIWwArehJSo1Sz71y6K1dM0c6LmxgQhkHhA",
+      "scope": "Section 3.2, equations 17 and 19, page 7",
+      "source_statement": "For the coloring $(p,s)=(29,6)$, the exact calculation gives $G_{29,22}\\left(\\frac{1}{2}\\right)=\\frac{17}{3}.$ By the Lipschitz estimate and periodicity in Lemma 2.3, every $U$ satisfying $U\\in\\left[\\frac{1}{2}-\\frac{1}{330},\\frac{1}{2}+\\frac{1}{330}\\right]\\pmod{29/2}$ satisfies $G_{29,22}(U)\\leq 6$. With $[A,B]=[6,17/2]$ in Lemma 2.6, the sufficient condition ( 14 ) becomes $\\frac{5a}{2}+\\frac{b}{165}\\geq\\frac{29}{2}.$ In particular, this applies whenever $a\\geq 6$.\nNext we use $(p,s)=(33,8)$. The exact interval verification in Section 4 establishes $G_{33,22}(U)\\leq 8\\qquad\\left(\\frac{9}{25}\\leq U\\leq\\frac{16}{25}\\right).$ Taking $[A,B]=[8,17/2]$ in ( 14 ), we obtain $\\frac{a}{2}+\\frac{7b}{25}\\geq\\frac{33}{2},\\qquad\\text{equivalently}\\qquad 25a+14b\\geq 825.$ Combining ( 18 ) and ( 20 ), we are left with $1\\leq a\\leq 5,\\qquad 25a+14b<825,\\qquad b\\geq 1,\\qquad\\gcd(a,b)=1.$ There are $187$ such pairs."
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
+    "reviewer": "site-review-MqfNoDv4DIWwArehJSo1Sz71y6K1dM0c6LmxgQhkHhA",
+    "source_sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85",
+    "target_digest": "c849e60e2a59099c6523fa20159ef4592d5594a2cd42f288baedddbab64fc830"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Section 3.2, equations 17 and 19, page 7",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "bf53ac556a34f7e26dae7d067e35e0d41daac0c0",
+    "sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85"
+  },
+  "source_digest": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85",
+  "sources": {
+    "README.md": {
+      "sha256": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def ramseyResidue (p x : ℝ) : ℝ := x - (⌊x/p⌋ : ℝ) * p\n\nnoncomputable def ramseyCircleGap (p : ℝ) (m : ℕ) (u β : ℝ) : ℝ := by\n  classical\n  let xs := ((Finset.range m).image fun k =>\n    ramseyResidue p (-u*(k : ℝ)^2-β*k)).sort (· ≤ ·)\n  let adjacent := (xs.zip xs.tail).map (fun pair => pair.2-pair.1)\n  exact (adjacent ++ [p + xs.headD 0 - xs.getLastD 0]).foldl max 0\n\nnoncomputable def ramseyMaxGap (p : ℝ) (m : ℕ) (u : ℝ) : ℝ :=\n  sSup (Set.range fun β : ℝ => ramseyCircleGap p m u β)\n\ndef ramseyTwentyTwoInterval : Prop :=\n  ramseyMaxGap 29 22 (1/2) = 17/3 ∧\n  (∀ u ∈ Set.Icc ((9 : ℝ)/25) (16/25), ramseyMaxGap 33 22 u ≤ 8)\n\ndef wishpool_target_prop : Prop :=\n  ramseyTwentyTwoInterval\n",
+    "state": "preparing",
+    "target_digest": "c849e60e2a59099c6523fa20159ef4592d5594a2cd42f288baedddbab64fc830"
+  },
+  "target_id": "proposition"
+}
