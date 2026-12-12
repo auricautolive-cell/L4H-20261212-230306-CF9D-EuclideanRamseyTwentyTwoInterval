@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The target includes both endpoints of the real interval. Bisection uses closed children, including the common midpoint.",
+      "clause": "source-claim",
+      "conclusion": "The first gap equals seventeen thirds and each gap in the second interval is bounded by eight.",
+      "definitions": "Both gap maxima use twenty-two sampled points, with the circumference parameter set separately in the two conjuncts.",
+      "dependencies": "The rational collision calculation is paired with the Lipschitz factor one hundred ten and a finite partition of the closed real interval.",
+      "hypotheses": "The uniform inequality requires membership between nine twenty-fifths and sixteen twenty-fifths, including both endpoints.",
+      "nonvacuity": "One half lies in the second interval as well. The two assertions at that coefficient refer to different moduli.",
+      "quantifiers": "The coefficient one half is fixed for modulus twenty-nine. Every real coefficient in the printed interval is covered for modulus thirty-three.",
+      "scope_and_credit": "Leung and Yip state the estimates on page 7 and give their bisection certificate on page 9. The target records the estimates.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "67259378ba3bb3369d3e77fdcd0546f40bb7cca70efe6c0055d78eec9cdfd80f",
+  "repository": "lean4human/L4H-20261212-230306-CF9D-EuclideanRamseyTwentyTwoInterval",
+  "reviewer_operation": "site-review-MqfNoDv4DIWwArehJSo1Sz71y6K1dM0c6LmxgQhkHhA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 7 equations 17 and 19 separate one exact maximum at half from an interval estimate. Exact collision evaluation reproduced seventeen thirds, and independent midpoint bisection gave sixty-three evaluations and thirty-two leaves.",
+  "source_digest": "275865cf8e0b896c050bb7adff66341946a19b7499e8e20cd09129f36fa4cc85",
+  "target_id": "proposition"
+}
